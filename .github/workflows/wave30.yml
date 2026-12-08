@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: wave30
+          ref: master
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -51,8 +51,8 @@ jobs:
           cp w30_hits_${{ matrix.shard }}.jsonl* w30_art/w30-${{ matrix.shard }}/ 2>/dev/null || true
           git add -A w30_art || true
           git commit -m "wave30 sweep ${{ matrix.shard }}" || true
-          git pull --rebase --autostash origin wave30 || true
-          git push origin HEAD:wave30 || true
+          git pull --rebase --autostash origin master || true
+          git push origin HEAD:master || true
 
   hunt:
     needs: sweep
@@ -65,7 +65,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: wave30
+          ref: master
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -103,5 +103,5 @@ jobs:
           cp hunt_${{ matrix.shard }}.jsonl wb_${{ matrix.shard }}.jsonl w30_art/h30-${{ matrix.shard }}/ 2>/dev/null || true
           git add -A w30_art || true
           git commit -m "wave30 hunt ${{ matrix.shard }}" || true
-          git pull --rebase --autostash origin wave30 || true
-          git push origin HEAD:wave30 || true
+          git pull --rebase --autostash origin master || true
+          git push origin HEAD:master || true
