@@ -1,0 +1,1 @@
+{"ip": "120.79.18.97", "port": 8787, "status": 200, "body": "{\"data\":[{\"id\":\"deepseek-chat\",\"object\":\"model\",\"owned_by\":\"deepseek-go-gateway\"},{\"id\":\"deepseek-reasoner\",\"object\":\"model\",\"owned_by\":\"deepseek-go-gateway\"}],\"object\":\"list\"}\n", "locked": false}
