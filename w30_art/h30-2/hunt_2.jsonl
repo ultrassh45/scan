@@ -1,0 +1,10 @@
+{"ip": "101.200.79.67", "port": "8086", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2641}
+{"ip": "118.178.94.150", "port": "8789", "n_models": 1, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "note": "", "ms": 1258}
+{"ip": "121.199.166.169", "port": "8787", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2187}
+{"ip": "39.104.86.168", "port": "8086", "n_models": 1, "verdict": "showcase", "note": "", "ms": 1274}
+{"ip": "39.96.67.192", "port": "8086", "n_models": 2, "verdict": "showcase", "note": "", "ms": 1341}
+{"ip": "47.111.109.48", "port": "8787", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2181}
+{"ip": "47.236.100.116", "port": "8787", "n_models": 0, "verdict": "not_gateway", "title": "AI Gateway · Dashboard"}
+{"ip": "47.98.227.43", "port": "8787", "n_models": 17, "verdict": "showcase", "note": "HTTP 503 {\"detail\":{\"error\":{\"message\":\"未找到登录凭据，请先在桌面端登录 CodeBuddy/WorkBuddy\",\"type\":\"auth_error\"}}", "ms": 2655}
+{"ip": "8.138.83.85", "port": "8787", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 2214}
+{"ip": "8.211.38.134", "port": "8089", "n_models": 0, "newapi": {"announcements": [], "bonus_mention": []}, "verdict": "needs_key", "ms": 1026}
